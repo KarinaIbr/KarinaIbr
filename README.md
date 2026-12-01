@@ -16,9 +16,9 @@ Selenium and pytest framework for Swag Labs, covering login, access control, inv
 
 **[API Automation Framework](https://github.com/KarinaIbr/api-automation-framework)** · [Allure Report](https://karinaibr.github.io/api-automation-framework/) · [Backend Defect](https://github.com/KarinaIbr/api-automation-framework/issues/1)
 
-Python, requests, and pytest framework for an address management API. Covers resource lifecycle, negative scenarios, and persisted state checks, with reusable API clients and fixture-based cleanup.
+Python, requests, and pytest framework for an address management API. Covers resource lifecycle, negative scenarios, and persisted state checks, with reusable API clients and fixture-based cleanup
 
-While testing `PATCH`, I found that a mixed valid and invalid `fieldMask` returns `500` instead of `400`. I documented the bug and kept the test in the suite with `xfail`.
+While testing `PATCH`, I found that a mixed valid and invalid `fieldMask` returns `500` instead of `400`. I documented the bug and kept the test in the suite with `xfail`
 
 **Technical Toolkit**
 
